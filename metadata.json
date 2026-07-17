@@ -1,0 +1,6 @@
+{
+  "name": "Aero-Flow Insight",
+  "description": "한화에어로스페이스를 위한 생산공정 최적화 및 병목 시뮬레이터 (공정 상관관계 분석, What-if 시나리오 시뮬레이션, AI 최적화 추천)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
